@@ -21,14 +21,20 @@ jobs:
       - name: Rebuild from GCAT
         run: python scripts/build_lv_failure_db.py --refresh
 
+      - name: Validate curated classifications
+        run: python scripts/validate_curated.py
+
+      - name: Rebuild site data
+        run: python scripts/build_site.py
+
       - name: Commit if changed
         run: |
-          if git diff --quiet -- data/lv_failures; then
+          if git diff --quiet -- data/lv_failures docs/data; then
             echo "No changes."
             exit 0
           fi
           git config user.name "lv-failure-db bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/lv_failures
+          git add data/lv_failures docs/data
           git commit -m "Update failure database from GCAT ($(date -u +%F))"
           git push

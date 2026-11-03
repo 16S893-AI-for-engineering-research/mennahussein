@@ -1,5 +1,8 @@
 """Build the orbital launch-vehicle failure database (failure to reach orbit).
 
+This script writes only GCAT-derived fields. Curated classifications (subsystem,
+failure mode, phase, sources) live in data/curated/ and are never written here.
+
 Source: GCAT launch list (McDowell), https://planet4589.org/space/gcat/tsv/launch/launch.tsv
 Scope:  orbital launches (LaunchCode starts with 'O'), 2000-01-01 to --end (default: today).
         The paper window (Hussein et al., Acta Astronautica 2025,
@@ -142,12 +145,6 @@ def build(rows: list[dict], end: dt.date, site_states: dict[str, str]) -> list[d
             "event_type": event,
             "success_score_pct": score,
             "gcat_failcode_raw": r.get("FailCode", ""),
-            "subsystem": "",            # to be classified (not in GCAT)
-            "failure_mode": "",         # to be classified (not in GCAT)
-            "phase": "",                # to be classified (not in GCAT)
-            "source": f"GCAT launch list, Launch_Tag {tag}",
-            "source_url": GCAT_LAUNCH_PAGE,
-            "verification": "gcat_only",
         })
     out.sort(key=lambda x: (x["launch_date"], x["case_id"]))
     return out
