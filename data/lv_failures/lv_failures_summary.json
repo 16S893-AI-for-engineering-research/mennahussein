@@ -1,0 +1,57 @@
+{
+  "scope": {
+    "orbital_only": true,
+    "start": "2000-01-01",
+    "end": "2026-11-03",
+    "paper_window_end": "2024-07-12",
+    "source": "https://planet4589.org/space/gcat/web/launch/index.html",
+    "scoring_rules": "https://planet4589.org/space/gcat/web/intro/success.html"
+  },
+  "total_records": 142,
+  "in_flight_failures": 137,
+  "pad_explosions": 5,
+  "by_event_type": {
+    "failure": 136,
+    "pad_explosion": 5,
+    "failure_partial": 1
+  },
+  "paper_table1_total": 118,
+  "difference_vs_paper": 19,
+  "by_country": {
+    "CN": 31,
+    "RU": 27,
+    "US": 24,
+    "IR": 11,
+    "J": 9,
+    "IN": 8,
+    "GUF": 7,
+    "KP": 5,
+    "NZ": 4,
+    "KI": 3,
+    "TTPI": 3,
+    "KR": 3,
+    "BR": 2,
+    "IL": 1,
+    "SU": 1,
+    "UK": 1,
+    "N": 1,
+    "AU": 1
+  },
+  "top_vehicles": {
+    "Proton-M/Briz-M": 8,
+    "Safir": 5,
+    "Chang Zheng 3B": 4,
+    "Electron": 4,
+    "Simorgh": 4,
+    "Shuang Quxian 1": 4,
+    "Zenit-3SL": 3,
+    "KT-1": 3,
+    "Soyuz-U-PVB": 3,
+    "Falcon 1": 3,
+    "Falcon 9": 3,
+    "Kuaizhou-1A": 3,
+    "Astra Rocket 3.3": 3,
+    "Firefly Alpha": 3,
+    "Kairos": 3
+  }
+}

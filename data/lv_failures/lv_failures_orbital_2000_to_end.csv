@@ -1,0 +1,143 @@
+case_id,launch_date,vehicle,variant,mission,payload,agency,country_code,launch_site,launch_pad,destination,gcat_launch_code,event_type,success_score_pct,gcat_failcode_raw,subsystem,failure_mode,phase,source,source_url,verification
+2000-U01,2000-02-10,M-V,-,ASTRO E,1.650,ISAS,J,KASC,M-V,-,OF,failure,0,S1P*,,,,"GCAT launch list, Launch_Tag 2000-U01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2000-F02,2000-03-12,Zenit-3SL,-,ICO F1,2.750,SEALC,KI,KLA,-,-,OF,failure,0,S2P,,,,"GCAT launch list, Launch_Tag 2000-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2000-074,2000-11-20,Kosmos 11K65M,-,QuickBird 1,2.365,PU,RU,GIK-1,LC132/1,-,OF40,failure,40,S2R,,,,"GCAT launch list, Launch_Tag 2000-074",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2000-F03,2000-12-27,Tsiklon-3,-,Gonets-D1 No. 19/20/21,1.350,RVSNR,RU,GIK-1,LC32/1,-,OF,failure,0,S3P,,,,"GCAT launch list, Launch_Tag 2000-F03",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2001-029,2001-07-12,Ariane 5G,-,Artemis,4.843,AE,GUF,CSG,ELA3,-,OF50,failure,50,S2U,,,,"GCAT launch list, Launch_Tag 2001-029",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2001-U01,2001-09-21,Taurus 2110,-,Warfighter-1,0.610,OSCC,US,V,576E,-,OF,failure,0,S2G*,,,,"GCAT launch list, Launch_Tag 2001-U01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2002-F01,2002-09-15,KT-1,-,HTSTL-1,0.036,PLA2AC,CN,TYSC,-,-,OF,failure,0,S2,,,,"GCAT launch list, Launch_Tag 2002-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2002-F02,2002-10-15,Soyuz-U-PVB,-,Foton-M No. 1,7.235,RAKA,RU,GIK-1,LC43/3,-,OF,failure,0,S1P,,,,"GCAT launch list, Launch_Tag 2002-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2002-053,2002-11-25,Proton-K/DM-2M,DM3,Astra 1K,6.050,ILSK,RU,GIK-5,LC81/23,-,OF40,failure,40,S4R,,,,"GCAT launch list, Launch_Tag 2002-053",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2002-F03,2002-12-11,Ariane 5ECA,-,Hot Bird 7,5.510,AE,GUF,CSG,ELA3,-,OF,failure,0,S1P,,,,"GCAT launch list, Launch_Tag 2002-F03",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2003-E01,2003-08-22,VLS-1,-,-,0.000,AEB,BR,ALCA,VLS,-,OE,pad_explosion,,PE,,,,"GCAT launch list, Launch_Tag 2003-E01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2003-U01,2003-09-16,KT-1,-,KT-1 Test Payload,0.034,PLA2AC,CN,TYSC,-,-,OF,failure,0,S4,,,,"GCAT launch list, Launch_Tag 2003-U01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2003-F02,2003-11-29,H-IIA 2024,-,IGS Optical-2,3.000,NASDA,J,TNSC,Y,-,OF,failure,0,S0S,,,,"GCAT launch list, Launch_Tag 2003-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2004-F01,2004-09-06,Shavit 1,-,'Ofeq-6,0.300,ISA,IL,PALB,-,-,OF,failure,0,S3I,,,,"GCAT launch list, Launch_Tag 2004-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2004-050,2004-12-21,Delta 4H,-,HLV-OLDSP,6.025,BLS,US,CC,SLC37B,-,OF45,failure,45,S1P,,,,"GCAT launch list, Launch_Tag 2004-050",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2004-052,2004-12-24,Tsiklon-3,-,Okean-O1 No. 9,2.289,KVR,RU,GIK-1,LC32/2,-,OF40,failure,40,S3U,,,,"GCAT launch list, Launch_Tag 2004-052",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2005-F04,2005-06-09,KT-1,?,MS-1?,0.050,PLA2AC,CN,TYSC,-,-,OF,failure,0,UX,,,,"GCAT launch list, Launch_Tag 2005-F04",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2005-F01,2005-06-21,Molniya 8K78M,ML,Molniya-3K No. 12L,1.780,KVR,RU,GIK-1,LC16/2,-,OF,failure,0,S2P,,,,"GCAT launch list, Launch_Tag 2005-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2005-F02,2005-06-21,Volna,-,TPS Solar Sail,0.153,VMFR,SU,BLA,-,-,OF,failure,0,S1P,,,,"GCAT launch list, Launch_Tag 2005-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2005-F03,2005-10-08,Rokot,-,Cryosat,0.670,EUROK,RU,GIK-1,LC133/3,-,OF,failure,0,S2P,,,,"GCAT launch list, Launch_Tag 2005-F03",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2006-006,2006-02-28,Proton-M/Briz-M,I,Arabsat 4A,3.341,ILSK,RU,GIK-5,LC200/39,-,OF40,failure,40,S4P2,,,,"GCAT launch list, Launch_Tag 2006-006",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2006-F01,2006-03-24,Falcon 1,-,Falconsat 2,0.020,SPX,TTPI,KMR,OM,-,OF,failure,0,S1P,,,,"GCAT launch list, Launch_Tag 2006-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2006-F02,2006-07-10,GSLV Mk I,b,Insat 4C,2.168,ISRO,IN,SHAR,SLP,-,OF,failure,0,S0P,,,,"GCAT launch list, Launch_Tag 2006-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2006-F03,2006-07-26,Dnepr,-,Dnepr Rideshare 4,0.921,KTRAS/RVSNR,RU,GIK-5,LC109/95,-,OF,failure,0,S2I,,,,"GCAT launch list, Launch_Tag 2006-F03",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2007-F01,2007-01-30,Zenit-3SL,-,NSS 8,5.920,SEALP,KI,KLA,-,-,OF,failure,0,PE,,,,"GCAT launch list, Launch_Tag 2007-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2007-F02,2007-03-21,Falcon 1,-,AFSS/LCT2,0.020,SPX,TTPI,KMR,OM,-,OF,failure,0,S2P,,,,"GCAT launch list, Launch_Tag 2007-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2007-F03,2007-09-05,Proton-M/Briz-M,I,JCSAT 11,5.007,ILSK,RU,GIK-5,LC200/39,-,OF,failure,0,S1S,,,,"GCAT launch list, Launch_Tag 2007-F03",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2008-011,2008-03-14,Proton-M/Briz-M,I,Americom 14,4.140,ILSK,RU,GIK-5,LC200/39,-,OF40,failure,40,S4P2,,,,"GCAT launch list, Launch_Tag 2008-011",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2008-F01,2008-08-03,Falcon 1,-,ORS Trailblazer,0.170,SPX,TTPI,KMR,OM,-,OF,failure,0,S1S,,,,"GCAT launch list, Launch_Tag 2008-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2008-F02,2008-08-16,Safir,-,-,0.020,IRSA,IR,SEM,SAF,-,OF,failure,0,S2,,,,"GCAT launch list, Launch_Tag 2008-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2009-F01,2009-02-24,Taurus 3110,-,Orbiting Carbon Observat,0.441,OSCC,US,V,576E,-,OF,failure,0,FF,,,,"GCAT launch list, Launch_Tag 2009-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2009-F02,2009-04-05,Unha-2,-,-,0.050,KCST,KP,TONGH,-,-,OF,failure,0,S3,,,,"GCAT launch list, Launch_Tag 2009-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2009-F03,2009-08-25,Naro-1,-,STSat-2,0.100,KARI,KR,NARO,LC1,-,OF,failure,0,FF,,,,"GCAT launch list, Launch_Tag 2009-F03",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2009-046,2009-08-31,Chang Zheng 3B,-,Palapa D,4.100,CALT,CN,XSC,LC2?,-,OF60,failure,60,S3P2,,,,"GCAT launch list, Launch_Tag 2009-046",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2010-F01,2010-04-15,GSLV Mk II,-,GSAT-4,2.200,ISRO,IN,SHAR,SLP,-,OF,failure,0,S3P,,,,"GCAT launch list, Launch_Tag 2010-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2010-F02,2010-06-10,Naro-1,-,STSat-2B,0.100,KARI,KR,NARO,LC1,-,OF,failure,0,AD,,,,"GCAT launch list, Launch_Tag 2010-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2010-F03,2010-12-05,Proton-M/DM-3,-,Uragan-M No. 739,5.332,KHRU,RU,GIK-5,LC81/24,-,OF,failure,0,S3U,,,,"GCAT launch list, Launch_Tag 2010-F03",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2010-F04,2010-12-25,GSLV Mk I,c,GSAT-5 Prime,2.250,ISRO,IN,SHAR,SLP,-,OF,failure,0,S0P,,,,"GCAT launch list, Launch_Tag 2010-F04",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2011-005,2011-02-01,Rokot,-,Musson-2 No. 11,0.900,KVR,RU,GIK-1,LC133/3,-,OF40,failure,40,S3R,,,,"GCAT launch list, Launch_Tag 2011-005",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2011-F01,2011-03-04,Taurus 3110,-,Glory,0.528,OSCC,US,V,576E,-,OF,failure,0,FF,,,,"GCAT launch list, Launch_Tag 2011-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2011-045,2011-08-17,Proton-M/Briz-M,III,Ekspress AM-4,6.700,KHRU,RU,GIK-5,LC200/39,-,OF40,failure,40,S4G,,,,"GCAT launch list, Launch_Tag 2011-045",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2011-F02,2011-08-18,Chang Zheng 2C,b,shijian shi yihao 04 xin,0.304,CALT,CN,JQ,LC603,-,OF,failure,0,S2I,,,,"GCAT launch list, Launch_Tag 2011-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2011-F03,2011-08-24,Soyuz-U-PVB,-,Progress 7K-TGM No.412,7.289,FKA,RU,GIK-5,LC1,-,OF,failure,0,S3P,,,,"GCAT launch list, Launch_Tag 2011-F03",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2011-F04,2011-12-23,Soyuz-2-1B,Fregat,Meridian No. 15L?,2.000,VVKO,RU,GIK-1,LC43/4,-,OF,failure,0,S3P,,,,"GCAT launch list, Launch_Tag 2011-F04",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2012-F01,2012-04-12,Unha-3,-,-,0.100,KCST,KP,SOHAE,LC1,-,OF,failure,0,S1,,,,"GCAT launch list, Launch_Tag 2012-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2012-F02,2012-05-23,Safir,-,Fajr,0.050,IRSA,IR,SEM,SAF,-,OF,failure,0,UX,,,,"GCAT launch list, Launch_Tag 2012-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2012-044,2012-08-06,Proton-M/Briz-M,III,Telkom-3,4.093,KHRU,RU,GIK-5,LC81/24,-,OF40,failure,40,S4P3,,,,"GCAT launch list, Launch_Tag 2012-044",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2012-F03,2012-09-22,Safir,-,Fajr,0.050,IRSA,IR,SEM,SAF,-,OF,failure,0,UX,,,,"GCAT launch list, Launch_Tag 2012-F03",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2012-070,2012-12-08,Proton-M/Briz-M,III,Yamal 402,5.463,ILSK,RU,GIK-5,LC200/39,-,OF50,failure,50,S4P4,,,,"GCAT launch list, Launch_Tag 2012-070",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2013-F01,2013-02-01,Zenit-3SL,-,Intelsat IS-27,6.215,ELUS,KI,KLA,-,-,OF,failure,0,S1G,,,,"GCAT launch list, Launch_Tag 2013-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2013-F02,2013-07-02,Proton-M/DM-3,-,"Glonass-M 48,49,50",5.332,KHRU,RU,GIK-5,LC81/24,-,OF,failure,0,S1G,,,,"GCAT launch list, Launch_Tag 2013-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2013-F03,2013-12-09,Chang Zheng 4B,-,CBERS 3,2.100,SAST,CN,TYSC,LC9,-,OF,failure,0,S3P,,,,"GCAT launch list, Launch_Tag 2013-F03",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2014-F01,2014-05-15,Proton-M/Briz-M,III,Ekspress AM-4R,6.745,KHRU,RU,GIK-5,LC200/39,-,OF,failure,0,S3P,,,,"GCAT launch list, Launch_Tag 2014-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2014-050,2014-08-22,Soyuz-ST-B,Fregat,GalileoSat 5-6,1.466,AE,GUF,CSG,ELS,-,OF40,failure,40,S4G2,,,,"GCAT launch list, Launch_Tag 2014-050",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2014-F02,2014-10-28,Antares 130,-,Cygnus Orb-3,8.356,OSC,US,MARS,Pad 0A,-,OF,failure,0,S1P,,,,"GCAT launch list, Launch_Tag 2014-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2015-024,2015-04-28,Soyuz-2-1A,-,Progress 7K-TGM No. 426,9.647,FKA,RU,GIK-5,LC31,-,OF30,failure,30,S3S,,,,"GCAT launch list, Launch_Tag 2015-024",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2015-F01,2015-05-16,Proton-M/Briz-M,III,Mexsat-1,6.325,ILSK,RU,GIK-5,LC200/39,-,OF,failure,0,S3P,,,,"GCAT launch list, Launch_Tag 2015-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2015-F02,2015-06-28,Falcon 9,1.1,Dragon C109,12.215,SPX,US,CC,LC40,-,OF,failure,0,S2P,,,,"GCAT launch list, Launch_Tag 2015-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2015-F03,2015-11-04,Super Strypi,-,Hiakasat,0.086,AFORS/SAND,US,KAU,KP,-,OF,failure,0,S1G,,,,"GCAT launch list, Launch_Tag 2015-F03",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2015-071,2015-12-05,Soyuz-2-1V,Volga,Kanopus-ST/KYuA-1,1.407,VVKO,RU,GIK-1,LC43/4,-,OF44,failure,44,S3S,,,,"GCAT launch list, Launch_Tag 2015-071",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2016-F01,2016-08-31,Chang Zheng 4C,-,Gaofen 10,3.000,SAST,CN,TYSC,LC9,-,OF,failure,0,S3R,,,,"GCAT launch list, Launch_Tag 2016-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2016-E01,2016-09-01,Falcon 9,FT3,Amos 6,0.000,SPX,US,CC,LC40,-,OE,pad_explosion,,PE,,,,"GCAT launch list, Launch_Tag 2016-E01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2016-F02,2016-12-01,Soyuz-U-PVB,-,Progress 7K-TGM No. 434,7.285,FKA,RU,GIK-5,LC1,-,OF,failure,0,S3P,,,,"GCAT launch list, Launch_Tag 2016-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2017-F01,2017-01-14,SS-520,4,TRICOM-1,0.003,JAXA,J,USC,K,-,OF,failure,0,U,,,,"GCAT launch list, Launch_Tag 2017-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2017-F02,2017-05-25,Electron,-,-,0.020,RLABN,NZ,MAHIA,LC1A,-,OF,failure,0,AD,,,,"GCAT launch list, Launch_Tag 2017-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2017-035,2017-06-18,Chang Zheng 3B,G2,Zhongxing-9A,5.250,CALT,CN,XSC,LC2,-,OF40,failure,40,S3G2,,,,"GCAT launch list, Launch_Tag 2017-035",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2017-F03,2017-07-02,Chang Zheng 5,-,SJ-18,8.000,CALT,CN,WEN,LC101,-,OF,failure,0,S1P,,,,"GCAT launch list, Launch_Tag 2017-F03",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2017-051,2017-08-31,PSLV-XL,-,IRNSS-1H,3.445,ISRO,IN,SHAR,SLP,-,OF20,failure,20,FF,,,,"GCAT launch list, Launch_Tag 2017-051",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2017-F05,2017-11-28,Soyuz-2-1B,Fregat,Soyuz Rideshare 5,3.073,FKA,RU,VOST,PU1S,-,OF,failure,0,S4G,,,,"GCAT launch list, Launch_Tag 2017-F05",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2018-012,2018-01-25,Ariane 5ECA,-,SES-14/Al Yah 3,8.658,AE,GUF,CSG,ELA3,-,OS65,failure_partial,65,S1G,,,,"GCAT launch list, Launch_Tag 2018-012",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2018-F01,2018-10-11,Soyuz-FG,-,Soyuz 11F732A48 No. 740,7.218,FKA,RU,GIK-5,LC1,-,OF,failure,0,S1S,,,,"GCAT launch list, Launch_Tag 2018-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2018-F02,2018-10-27,Zhuque-1,-,Weilai,0.020,LANDSP,CN,JQ,LC43/95?,-,OF,failure,0,S3G,,,,"GCAT launch list, Launch_Tag 2018-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2019-F01,2019-01-15,Simorgh,-,-,0.090,IRSA,IR,SEM,IKSC,-,OF,failure,0,S2?,,,,"GCAT launch list, Launch_Tag 2019-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2019-F02,2019-02-05,Safir,-,Dousti,0.052,IRSA,IR,SEM,SAF,-,OF,failure,0,S2P?,,,,"GCAT launch list, Launch_Tag 2019-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2019-F03,2019-03-27,OS-M1,-,-,0.010,LYK,CN,JQ,-,-,OF,failure,0,S2G,,,,"GCAT launch list, Launch_Tag 2019-F03",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2019-F04,2019-05-22,Chang Zheng 4C,-,-,1.040,SAST,CN,TYSC,LC9,-,OF,failure,0,S3R,,,,"GCAT launch list, Launch_Tag 2019-F04",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2019-F05,2019-07-11,Vega,1,FalconEye 1,1.197,AE,GUF,CSG,ZLV,-,OF,failure,0,S2P,,,,"GCAT launch list, Launch_Tag 2019-F05",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2019-E01,2019-08-29,Safir,-,-,0.000,IRSA,IR,SEM,-,-,OE,pad_explosion,,PE,,,,"GCAT launch list, Launch_Tag 2019-E01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2020-F01,2020-02-09,Simorgh,-,-,0.090,IRSA,IR,SEM,IKSC,-,OF,failure,0,S2U?,,,,"GCAT launch list, Launch_Tag 2020-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2020-F02,2020-03-16,Chang Zheng 7A,-,XYZ-6,5.000,CALT,CN,WEN,LC201,-,OF,failure,0,S2P,,,,"GCAT launch list, Launch_Tag 2020-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2020-F03,2020-04-09,Chang Zheng 3B,G2,Nusantara Dua,5.550,CALT,CN,XSC,LC2,-,OF,failure,0,S3P,,,,"GCAT launch list, Launch_Tag 2020-F03",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2020-F04,2020-05-25,LauncherOne,-,-,0.040,VORB,US,MHV,RW12/30,-,OF,failure,0,S1P,,,,"GCAT launch list, Launch_Tag 2020-F04",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2020-F05,2020-07-04,Electron,-,Electron 13 Rideshare,0.103,RLABN,NZ,MAHIA,LC1A,-,OF,failure,0,S2E,,,,"GCAT launch list, Launch_Tag 2020-F05",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2020-F06,2020-07-10,Kuaizhou-11,-,Jilin-1 GF02,0.327,EXPACE,CN,JQ,LC43/95,-,OF,failure,0,S3P,,,,"GCAT launch list, Launch_Tag 2020-F06",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2020-F07,2020-09-12,Astra Rocket 3.1,-,-,0.005,ASTRV,US,PSCA,LP3B,-,OF,failure,0,S1G,,,,"GCAT launch list, Launch_Tag 2020-F07",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2020-F08,2020-09-12,Kuaizhou-1A,-,-,0.230,EXPACE,CN,JQ,LC43/95,-,OF,failure,0,S4?,,,,"GCAT launch list, Launch_Tag 2020-F08",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2020-U01,2020-11-17,Vega,1,SEOSAT-Ingenio,0.925,AE,GUF,CSG,ZLV,-,OF,failure,0,S4G,,,,"GCAT launch list, Launch_Tag 2020-U01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2020-F09,2020-12-15,Astra Rocket 3.2,-,-,0.005,ASTRV,US,PSCA,LP3B,-,OF,failure,0,S2P,,,,"GCAT launch list, Launch_Tag 2020-F09",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2021-F01,2021-02-01,Shuang Quxian 1,2,-,0.010,XJRY,CN,JQ,LC43/95,-,OF,failure,0,S1G,,,,"GCAT launch list, Launch_Tag 2021-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2021-F02,2021-05-15,Electron,-,Global-8/Global-9,0.110,RLABN,NZ,MAHIA,LC1A,-,OF,failure,0,S2I,,,,"GCAT launch list, Launch_Tag 2021-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2021-F03,2021-06-12,Simorgh,-,-,0.090,IRSA,IR,SEM,IKSC,-,OF,failure,0,U,,,,"GCAT launch list, Launch_Tag 2021-F03",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2021-F05,2021-08-03,Shuang Quxian 1,3,Jilin-1 MF01,0.018,XJRY,CN,JQ,LC43/95B,-,OF,failure,0,FF,,,,"GCAT launch list, Launch_Tag 2021-F05",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2021-F06,2021-08-12,GSLV Mk II,c,GISAT-1,2.268,ISRO,IN,SHAR,SLP,-,OF,failure,0,S3I,,,,"GCAT launch list, Launch_Tag 2021-F06",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2021-F07,2021-08-28,Astra Rocket 3.3,-,STP-27AD1,0.050,ASTRV,US,PSCA,LP3B,-,OF,failure,0,S1P,,,,"GCAT launch list, Launch_Tag 2021-F07",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2021-F08,2021-09-03,Firefly Alpha,I,-,0.056,FFLY,US,VSFB,SLC2W,-,OF,failure,0,S1P,,,,"GCAT launch list, Launch_Tag 2021-F08",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2021-F09,2021-10-21,Nuri,-,-,1.500,KARI,KR,NARO,LC2,-,OF,failure,0,S3U,,,,"GCAT launch list, Launch_Tag 2021-F09",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2021-F10,2021-12-15,Kuaizhou-1A,-,-,0.260,EXPACE,CN,JQ,LC43/95,-,OF,failure,0,S3P,,,,"GCAT launch list, Launch_Tag 2021-F10",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2021-133,2021-12-27,Angara A5/Persei,-,-,20.000,KHRU,RU,GIK-1,LC35/1,-,OF40,failure,40,S3R,,,,"GCAT launch list, Launch_Tag 2021-133",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2021-F11,2021-12-30,Simorgh,-,-,0.090,IRSA,IR,SEM,IKSC,-,OF,failure,0,S2U?,,,,"GCAT launch list, Launch_Tag 2021-F11",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2022-F01,2022-02-10,Astra Rocket 3.3,-,VCLS Demo 2,0.013,ASTRV,US,SPFLA,SLC46,-,OF,failure,0,FF,,,,"GCAT launch list, Launch_Tag 2022-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2022-F02,2022-05-13,Shuang Quxian 1,3,Jilin-1 MF01,0.018,XJRY,CN,JQ,LC43/95B,-,OF,failure,0,S3G,,,,"GCAT launch list, Launch_Tag 2022-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2022-F03,2022-06-12,Astra Rocket 3.3,-,TROPICS 1,0.008,ASTRV,US,SPFLA,SLC46,-,OF,failure,0,S2P,,,,"GCAT launch list, Launch_Tag 2022-F03",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2022-U02,2022-08-07,SSLV,-,EOS-02,0.138,ISRO,IN,SHAR,FLP,-,OF,failure,0,S3G,,,,"GCAT launch list, Launch_Tag 2022-U02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2022-F04,2022-10-12,Epsilon,2PBS,-,0.692,JAXA,J,USC,EP,-,OF,failure,0,S2G,,,,"GCAT launch list, Launch_Tag 2022-F04",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2022-F05,2022-12-14,Zhuque-2,-,-,0.150,LANDSP,CN,JQ,LC43/96,-,OF,failure,0,S2P,,,,"GCAT launch list, Launch_Tag 2022-F05",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2022-F06,2022-12-21,Vega C,-,Pleiades NEO 5/6,1.844,AE,GUF,CSG,ZLV,-,OF,failure,0,S2P,,,,"GCAT launch list, Launch_Tag 2022-F06",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2023-F01,2023-01-09,LauncherOne,-,Start Me Up,0.073,VORB,UK,NEWQ,RW12/30,-,OF,failure,0,S2P,,,,"GCAT launch list, Launch_Tag 2023-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2023-F02,2023-01-10,RS1,-,-,0.022,ABLSS,US,PSCA,LP3C,-,OF,failure,0,S1P,,,,"GCAT launch list, Launch_Tag 2023-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2023-F10,2023-03-04,Qaem-100,-,-,0.050,IRGC,IR,SHAHR,-,Arabian Sea?,OF,failure,0,U,,,,"GCAT launch list, Launch_Tag 2023-F10",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2023-F03,2023-03-07,H3-22S,-,ALOS 3,2.900,JAXA,J,TNSC,Y2,-,OF,failure,0,S2I,,,,"GCAT launch list, Launch_Tag 2023-F03",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2023-F04,2023-03-23,Terran 1,-,-,0.001,RELSP,US,CC,LC16,-,OF,failure,0,S2I,,,,"GCAT launch list, Launch_Tag 2023-F04",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2023-F06,2023-05-30,Cheonlima-1,-,-,0.200,KCST,KP,SOHAE,LC2,-,OF,failure,0,S2I,,,,"GCAT launch list, Launch_Tag 2023-F06",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2023-F07,2023-08-23,Cheonlima-1,-,-,0.200,KCST,KP,SOHAE,LC2,-,OF,failure,0,AD,,,,"GCAT launch list, Launch_Tag 2023-F07",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2023-F08,2023-09-19,Electron,-,Capella 12 Acadia-2,0.180,RLABN,NZ,MAHIA,LC1B,-,OF,failure,0,S2E,,,,"GCAT launch list, Launch_Tag 2023-F08",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2023-F09,2023-09-21,Gushenxing 1,1,Jilin-1 GF04B,0.230,XIDO,CN,JQ,LC43/95A,-,OF,failure,0,S1P,,,,"GCAT launch list, Launch_Tag 2023-F09",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2023-202,2023-12-22,Firefly Alpha,I,Tantrum,0.250,FFLY,US,VSFB,SLC2W,-,OF40,failure,40,S2R,,,,"GCAT launch list, Launch_Tag 2023-202",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2024-F01,2024-03-13,Kairos,-,Tanki Uchaigegata Kogata,0.150,SPONE,J,KII,LC1,-,OF,failure,0,AD,,,,"GCAT launch list, Launch_Tag 2024-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2024-F02,2024-05-27,NK Kerolox LV,-,-,0.200,KCST,KP,SOHAE,LC2,-,OF,failure,0,S1P,,,,"GCAT launch list, Launch_Tag 2024-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2024-F03,2024-07-10,Shuang Quxian 1,3?,Yunyao-1,0.300,XJRY,CN,JQ,LC43/95A,-,OF,failure,0,S4I?,,,,"GCAT launch list, Launch_Tag 2024-F03",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2024-129,2024-07-12,Falcon 9,FT5,Starlink Group 9-3,15.750,SPX,US,VSFBS,SLC4E,-,OF40,failure,40,S2R,,,,"GCAT launch list, Launch_Tag 2024-129",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2024-F04,2024-12-18,Kairos,-,Tatara-1,0.150,SPONE,J,KII,LC1,-,OF,failure,0,S1S,,,,"GCAT launch list, Launch_Tag 2024-F04",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2024-F05,2024-12-27,Lijian-1,-,-,0.800,ZKYT,CN,JQ,LC130,-,OF,failure,0,S3G,,,,"GCAT launch list, Launch_Tag 2024-F05",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2025-F01,2025-01-16,Starship V2,R2,Ship 33,120.000,SPX,US,STB,OLP1,-,OF,failure,0,S2P,,,,"GCAT launch list, Launch_Tag 2025-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2025-E01,2025-03-01,Kuaizhou-1A,-,Unknown,0.200,EXPACE,CN,JQ,LC43/95A,-,OE,pad_explosion,,PE,,,,"GCAT launch list, Launch_Tag 2025-E01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2025-F03,2025-03-06,Starship V2,R2,Ship 34,120.000,SPX,US,STB,OLP1,-,OF,failure,0,S2P,,,,"GCAT launch list, Launch_Tag 2025-F03",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2025-F04,2025-03-30,Spectrum,-,-,0.000,ISAR,N,AND,ISAR,-,OF,failure,0,S1G,,,,"GCAT launch list, Launch_Tag 2025-F04",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2025-U01,2025-04-29,Firefly Alpha,I,LM-400 Tech Demo,1.000,FFLY,US,VSFB,SLC2W,-,OF,failure,0,S1S,,,,"GCAT launch list, Launch_Tag 2025-U01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2025-F05,2025-05-18,PSLV-XL,-,RISAT-1B,1.700,ISRO,IN,SHAR,FLP,-,OF,failure,0,S3P,,,,"GCAT launch list, Launch_Tag 2025-F05",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2025-F06,2025-07-29,Eris Block 1,-,-,0.020,GILM,AU,BOWEN,-,-,OF,failure,0,S1U,,,,"GCAT launch list, Launch_Tag 2025-F06",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2025-F07,2025-08-15,Zhuque-2E,-,WHJSW 07?,0.150,LANDSP,CN,JQ,LC43/96A,-,OF,failure,0,S2G,,,,"GCAT launch list, Launch_Tag 2025-F07",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2025-F08,2025-09-18,Zoljanah,-,-,0.000,IRGC,IR,SEM,-,-,OF,failure,0,S1,,,,"GCAT launch list, Launch_Tag 2025-F08",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2025-U05,2025-11-10,Gushenxing 1,1,Jixing Gaofen 04C,0.200,XIDO,CN,JQ,LC43/95B,-,OF,failure,0,S4P,,,,"GCAT launch list, Launch_Tag 2025-U05",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2025-U06,2025-12-22,H3-22S,-,QZS 5,4.800,JAXA,J,TNSC,Y2,-,OF20,failure,20,FF,,,,"GCAT launch list, Launch_Tag 2025-U06",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2025-F09,2025-12-23,HANBIT-NANO,L,-,0.000,INNOSP,BR,ALCA,HAN,-,OF,failure,0,S1P,,,,"GCAT launch list, Launch_Tag 2025-F09",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2026-F01,2026-01-12,PSLV-DL,-,PSLV Rideshare 20,0.600,ISRO,IN,SHAR,FLP,-,OF,failure,0,S3G,,,,"GCAT launch list, Launch_Tag 2026-F01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2026-F02,2026-01-16,Chang Zheng 3B,G2,SJ-32,4.000,CALT,CN,XSC,LC2,-,OF,failure,0,S3,,,,"GCAT launch list, Launch_Tag 2026-F02",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2026-F03,2026-01-17,Gushenxing-2,-,Unk Sat 1-6,0.800,XIDO,CN,JQ,-,-,OF,failure,0,S1,,,,"GCAT launch list, Launch_Tag 2026-F03",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2026-F04,2026-03-05,Kairos,-,Tatara-1R,0.150,SPONE,J,KII,LC1,-,OF,failure,0,S1,,,,"GCAT launch list, Launch_Tag 2026-F04",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2026-F05,2026-04-03,Tianlong-3,-,-,10.000,TIANB,CN,JQ,LC120B,-,OF,failure,0,S1P,,,,"GCAT launch list, Launch_Tag 2026-F05",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2026-085,2026-04-19,New Glenn 7x2,1,-,6.000,BLOR,US,CC,LC36,-,OF40,failure,40,S2P2,,,,"GCAT launch list, Launch_Tag 2026-085",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2026-E01,2026-05-29,New Glenn 7x2,1,-,0.000,BLOR,US,CC,LC36,-,OE,pad_explosion,,PE,,,,"GCAT launch list, Launch_Tag 2026-E01",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
+2026-F06,2026-08-10,Chang Zheng 7A,-,Zhongxing-4B,5.000,CALT,CN,WEN,LC201,-,OF,failure,0,-,,,,"GCAT launch list, Launch_Tag 2026-F06",https://planet4589.org/space/gcat/web/launch/index.html,gcat_only
