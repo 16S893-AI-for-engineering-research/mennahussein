@@ -3,7 +3,7 @@
   "scope": {
    "orbital_only": true,
    "start": "2000-01-01",
-   "end": "2026-11-14",
+   "end": "2026-11-15",
    "paper_window_end": "2024-07-12",
    "source": "https://planet4589.org/space/gcat/web/launch/index.html",
    "scoring_rules": "https://planet4589.org/space/gcat/web/intro/success.html"
@@ -3853,7 +3853,7 @@
    "case_id": "2026-085",
    "launch_date": "2026-04-19",
    "vehicle": "New Glenn 7x2",
-   "variant": "1",
+   "variant": "2",
    "mission": "-",
    "payload": "6.000",
    "agency": "BLOR",
@@ -3880,7 +3880,7 @@
    "case_id": "2026-E01",
    "launch_date": "2026-05-29",
    "vehicle": "New Glenn 7x2",
-   "variant": "1",
+   "variant": "2",
    "mission": "-",
    "payload": "0.000",
    "agency": "BLOR",
