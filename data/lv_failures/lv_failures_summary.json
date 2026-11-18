@@ -2,25 +2,25 @@
   "scope": {
     "orbital_only": true,
     "start": "2000-01-01",
-    "end": "2026-11-17",
+    "end": "2026-11-18",
     "paper_window_end": "2024-07-12",
     "source": "https://planet4589.org/space/gcat/web/launch/index.html",
     "scoring_rules": "https://planet4589.org/space/gcat/web/intro/success.html"
   },
-  "total_records": 142,
-  "in_flight_failures": 137,
+  "total_records": 143,
+  "in_flight_failures": 138,
   "pad_explosions": 5,
   "by_event_type": {
-    "failure": 136,
+    "failure": 137,
     "pad_explosion": 5,
     "failure_partial": 1
   },
   "paper_table1_total": 118,
-  "difference_vs_paper": 19,
+  "difference_vs_paper": 20,
   "by_country": {
     "CN": 31,
     "RU": 27,
-    "US": 24,
+    "US": 25,
     "IR": 11,
     "J": 9,
     "IN": 8,

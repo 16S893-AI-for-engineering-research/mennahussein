@@ -3,12 +3,12 @@
   "scope": {
    "orbital_only": true,
    "start": "2000-01-01",
-   "end": "2026-11-17",
+   "end": "2026-11-18",
    "paper_window_end": "2024-07-12",
    "source": "https://planet4589.org/space/gcat/web/launch/index.html",
    "scoring_rules": "https://planet4589.org/space/gcat/web/intro/success.html"
   },
-  "in_flight_failures": 137,
+  "in_flight_failures": 138,
   "pad_explosions": 5,
   "paper_table1_total": 118,
   "curated_rows": 137,
@@ -41,12 +41,12 @@
   "2023": 10,
   "2024": 6,
   "2025": 11,
-  "2026": 7
+  "2026": 8
  },
  "by_country": {
   "CN": 30,
   "RU": 27,
-  "US": 22,
+  "US": 23,
   "IR": 10,
   "J": 9,
   "IN": 8,
@@ -87,13 +87,14 @@
  },
  "by_subsystem": {
   "Propulsion": 76,
-  "Unknown": 30,
+  "Unknown": 31,
   "GNC": 21,
   "Separation": 8,
   "Electrical": 2
  },
  "by_review_status": {
-  "draft": 137
+  "draft": 137,
+  "Unknown": 1
  },
  "records": [
   {
@@ -3928,6 +3929,33 @@
    "source_url": "https://planet4589.org/space/gcat/web/intro/success.html",
    "review_status": "draft",
    "notes": "GCAT FailCode '-' (decoded from GCAT success definitions; not independently verified)",
+   "year": 2026
+  },
+  {
+   "case_id": "2026-F07",
+   "launch_date": "2026-11-15",
+   "vehicle": "Vulcan Centaur VC6L",
+   "variant": "-",
+   "mission": "Vulcan LEO 1",
+   "payload": "20.000",
+   "agency": "ULAD",
+   "country_code": "US",
+   "launch_site": "CC",
+   "launch_pad": "SLC41",
+   "destination": "-",
+   "gcat_launch_code": "OF",
+   "event_type": "failure",
+   "success_score_pct": "0",
+   "gcat_failcode_raw": "-",
+   "subsystem": "",
+   "failure_mode": "",
+   "phase": "",
+   "failure_time_s": "",
+   "propulsion_detail": "",
+   "verification": "",
+   "source_url": "",
+   "review_status": "",
+   "notes": "",
    "year": 2026
   }
  ]
