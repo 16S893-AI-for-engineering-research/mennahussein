@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LV Failure Database</title>
+<style>
+  :root { --ink:#1a1a1a; --muted:#666; --line:#e2e2e2; --accent:#2E7D4F; --warn:#B7791F; --bg:#fff; --card:#fafafa; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:var(--bg); }
+  header { padding:24px 32px 8px; border-bottom:1px solid var(--line); }
+  h1 { margin:0 0 4px; font-size:22px; }
+  .sub { color:var(--muted); margin:0 0 12px; }
+  .banner { background:#FFF8E6; border:1px solid #F0D9A0; color:#6b4e12; padding:8px 12px; border-radius:6px; font-size:13px; margin-bottom:12px; }
+  main { padding:20px 32px 40px; max-width:1200px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin-bottom:20px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px 14px; }
+  .card b { display:block; font-size:24px; }
+  .card span { color:var(--muted); font-size:12px; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  @media (max-width:850px){ .grid{ grid-template-columns:1fr; } }
+  section { border:1px solid var(--line); border-radius:8px; padding:14px; }
+  section h2 { font-size:15px; margin:0 0 8px; }
+  .hint { color:var(--muted); font-size:12px; margin:0 0 8px; }
+  svg text { font:11px system-ui,sans-serif; fill:#333; }
+  .bar { fill:var(--accent); }
+  .bar.alt { fill:var(--warn); }
+  .controls { display:flex; flex-wrap:wrap; gap:8px; margin:20px 0 10px; align-items:center; }
+  input, select { font:inherit; padding:6px 8px; border:1px solid #ccc; border-radius:6px; }
+  input { min-width:240px; }
+  a.btn { font-size:13px; color:var(--accent); text-decoration:none; border:1px solid var(--accent); padding:5px 10px; border-radius:6px; }
+  table { width:100%; border-collapse:collapse; font-size:12.5px; }
+  th, td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { background:var(--card); position:sticky; top:0; }
+  td.num { text-align:right; font-variant-numeric:tabular-nums; }
+  .tag { display:inline-block; font-size:11px; padding:1px 6px; border-radius:4px; background:#eee; color:#444; }
+  .tag.draft { background:#FFF1D6; color:#7a5300; }
+  .tag.reviewed { background:#DDEFE3; color:#1f5d37; }
+  .wrap { max-height:520px; overflow:auto; border:1px solid var(--line); border-radius:6px; }
+  footer { color:var(--muted); font-size:12px; padding:0 32px 32px; max-width:1200px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Launch Vehicle Failure Database</h1>
+  <p class="sub">Orbital failures to reach orbit, 2000 to date. Source: GCAT (McDowell). Curated fields are marked by review status.</p>
+  <div class="banner">Trial site. Most rows are <b>draft</b>: subsystem values are decoded from GCAT FailCode and have not been independently verified. Do not cite counts by subsystem yet.</div>
+</header>
+<main>
+  <div class="cards" id="cards"></div>
+
+  <div class="grid">
+    <section>
+      <h2>Failures per year</h2>
+      <p class="hint">In-flight failures by launch year (GCAT outcome codes).</p>
+      <div id="chart-year"></div>
+    </section>
+    <section>
+      <h2>Failures by launch-site country</h2>
+      <p class="hint">GCAT StateCode of the launch site. Top 12 shown.</p>
+      <div id="chart-country"></div>
+    </section>
+    <section>
+      <h2>Failures by subsystem (draft)</h2>
+      <p class="hint">Decoded from GCAT FailCode of the first failing stage. Unverified.</p>
+      <div id="chart-sub"></div>
+    </section>
+    <section>
+      <h2>Top vehicles</h2>
+      <p class="hint">Vehicle families with the most failures.</p>
+      <div id="chart-veh"></div>
+    </section>
+  </div>
+
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search vehicle, agency, mission, case ID">
+    <select id="fsub"><option value="">All subsystems</option></select>
+    <select id="fyear"><option value="">All years</option></select>
+    <select id="ftype">
+      <option value="">All events</option>
+      <option value="failure">In-flight failure</option>
+      <option value="failure_partial">Partial (score &lt; 75)</option>
+      <option value="pad_explosion">Pad explosion</option>
+    </select>
+    <a class="btn" id="dl" href="data/failures.csv" download>Download CSV</a>
+    <a class="btn" href="data/failures.json" download>Download JSON</a>
+    <span id="count" class="hint"></span>
+  </div>
+  <div class="wrap">
+    <table>
+      <thead><tr>
+        <th>Date</th><th>Case ID</th><th>Vehicle</th><th>Agency</th><th>Mission</th>
+        <th>Site</th><th>Country</th><th>Event</th><th>GCAT FailCode</th><th>Subsystem</th><th>Status</th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+</main>
+<footer>
+  Data: McDowell, GCAT, planet4589.org/space/gcat (check licence before reuse). Scoring rules:
+  planet4589.org/space/gcat/web/intro/success.html. Pad explosions are shown but not counted as in-flight failures.
+  Paper reference: Hussein et al., Acta Astronautica (2025), doi:10.1016/j.actaastro.2025.03.015.
+</footer>
+
+<script>
+const NS = "http://www.w3.org/2000/svg";
+let DATA = null;
+
+function el(tag, attrs = {}, text) {
+  const e = document.createElement(tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (text !== undefined) e.textContent = text;
+  return e;
+}
+function svg(w, h) { return el("svg", { viewBox: `0 0 ${w} ${h}`, width: "100%", role: "img" }); }
+function svgEl(tag, attrs, text) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (text !== undefined) e.textContent = text;
+  return e;
+}
+
+function barChart(container, entries, opts = {}) {
+  const W = 540, rowH = 22, left = opts.labelWidth || 110, right = 50;
+  const H = entries.length * rowH + 8;
+  const max = Math.max(1, ...entries.map(e => e[1]));
+  const s = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%" });
+  entries.forEach(([label, v], i) => {
+    const y = i * rowH + 4;
+    const w = ((W - left - right) * v) / max;
+    s.appendChild(svgEl("text", { x: left - 6, y: y + 14, "text-anchor": "end" }, label));
+    s.appendChild(svgEl("rect", { x: left, y: y + 3, width: Math.max(w, 1), height: rowH - 8, class: "bar" + (opts.alt ? " alt" : "") }));
+    s.appendChild(svgEl("text", { x: left + w + 6, y: y + 14 }, String(v)));
+  });
+  container.replaceChildren(s);
+}
+
+function columnChart(container, entries) {
+  const W = 540, H = 220, pad = { l: 34, r: 8, t: 10, b: 36 };
+  const max = Math.max(1, ...entries.map(e => e[1]));
+  const bw = (W - pad.l - pad.r) / entries.length;
+  const s = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%" });
+  s.appendChild(svgEl("line", { x1: pad.l, x2: W - pad.r, y1: H - pad.b, y2: H - pad.b, stroke: "#999" }));
+  s.appendChild(svgEl("text", { x: pad.l - 4, y: pad.t + 8, "text-anchor": "end" }, String(max)));
+  entries.forEach(([label, v], i) => {
+    const h = ((H - pad.t - pad.b) * v) / max;
+    const x = pad.l + i * bw + 2;
+    s.appendChild(svgEl("rect", { x, y: H - pad.b - h, width: bw - 4, height: h, class: "bar" }));
+    if (i % 2 === 0 || entries.length <= 14) {
+      s.appendChild(svgEl("text", { x: x + (bw - 4) / 2, y: H - pad.b + 14, "text-anchor": "middle" }, label));
+    }
+  });
+  container.replaceChildren(s);
+}
+
+function renderCards() {
+  const m = DATA.meta;
+  const items = [
+    ["In-flight failures", m.in_flight_failures],
+    ["Pad explosions (not counted)", m.pad_explosions],
+    ["Paper Table 1 total (2000–Jul 2024)", m.paper_table1_total],
+    ["Failures reviewed", `${m.reviewed_rows} / ${m.in_flight_failures}`],
+  ];
+  document.getElementById("cards").replaceChildren(...items.map(([k, v]) => {
+    const c = el("div", { class: "card" });
+    c.appendChild(el("b", {}, String(v)));
+    c.appendChild(el("span", {}, k));
+    return c;
+  }));
+}
+
+function fillSelect(id, values) {
+  const sel = document.getElementById(id);
+  values.forEach(v => sel.appendChild(el("option", { value: v }, v)));
+}
+
+function statusTag(s) {
+  return el("span", { class: "tag " + (s || "") }, s || "—");
+}
+
+function renderTable() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const sub = document.getElementById("fsub").value;
+  const yr = document.getElementById("fyear").value;
+  const ty = document.getElementById("ftype").value;
+  const rows = DATA.records.filter(r => {
+    if (ty && r.event_type !== ty) return false;
+    if (sub && (r.subsystem || "Unknown") !== sub) return false;
+    if (yr && String(r.year) !== yr) return false;
+    if (q) {
+      const hay = [r.case_id, r.vehicle, r.agency, r.mission, r.launch_site].join(" ").toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+  document.getElementById("count").textContent = `${rows.length} rows shown`;
+  const body = document.getElementById("rows");
+  body.replaceChildren(...rows.slice(0, 500).map(r => {
+    const tr = el("tr");
+    [r.launch_date, r.case_id, r.vehicle, r.agency, r.mission, r.launch_site,
+     r.country_code, r.event_type, r.gcat_failcode_raw, r.subsystem || "—"]
+      .forEach(v => tr.appendChild(el("td", {}, String(v ?? ""))));
+    tr.appendChild(el("td")).appendChild(statusTag(r.review_status));
+    return tr;
+  }));
+  if (rows.length > 500) {
+    body.appendChild(el("tr", {}, "")).appendChild(el("td", { colspan: 11 }, `Showing first 500 of ${rows.length}. Narrow the filter or download the CSV.`));
+  }
+}
+
+async function main() {
+  DATA = await (await fetch("data/failures.json")).json();
+  renderCards();
+
+  const f = DATA.records.filter(r => r.event_type === "failure" || r.event_type === "failure_partial");
+  const years = Object.entries(DATA.by_year);
+  columnChart(document.getElementById("chart-year"), years);
+  barChart(document.getElementById("chart-country"), Object.entries(DATA.by_country).slice(0, 12), { labelWidth: 70 });
+  barChart(document.getElementById("chart-sub"), Object.entries(DATA.by_subsystem), { labelWidth: 110, alt: true });
+  barChart(document.getElementById("chart-veh"), Object.entries(DATA.by_vehicle).slice(0, 12), { labelWidth: 150 });
+
+  fillSelect("fsub", [...new Set(DATA.records.map(r => r.subsystem || "Unknown"))].sort());
+  fillSelect("fyear", [...new Set(f.map(r => String(r.year)))].sort().reverse());
+  ["q", "fsub", "fyear", "ftype"].forEach(id => document.getElementById(id).addEventListener("input", renderTable));
+  renderTable();
+}
+main().catch(e => {
+  document.querySelector("main").prepend(el("p", {}, "Failed to load data: " + e.message));
+});
+</script>
+</body>
+</html>
