@@ -151,6 +151,157 @@
 
         <div class="timeline-item">
           <div class="log-meta">
+            <span class="log-date">Dec 12, 2026</span>
+            <span class="log-tag shipped">Shipped</span>
+          </div>
+          <h3>First runnable tool chain: engine, trajectory, MPC, verifier, failure-case sampling</h3>
+          <p>
+            Before this, every approved run stopped as "blocked" because no physics tools were connected.
+            A deliberately simple first version (<code>simple-v1</code>) now lets a run go all the way from a failure case
+            to a result that is checked by code and waiting for human review.
+          </p>
+          <ul>
+            <li>Engine model: full thrust until a synthetic failure time, then a set fraction of thrust; constant Isp</li>
+            <li>Trajectory model: straight up-and-down flight (altitude, vertical speed, mass) with drag</li>
+            <li>MPC solver: at each step it sees only the current thrust and searches throttle settings over a short look-ahead window</li>
+            <li>Verifier: five independent checks, including a SciPy re-integration of the trajectory; the LLM cannot override them</li>
+            <li>Failure-case sampler: picks database cases by subsystem and phase, then draws failure time and remaining thrust by seeded Latin hypercube, producing draft specs for human review before any run</li>
+            <li>Example case (thrust drops to 70% at 20 s, climb to 1000 m): one configuration passes all checks, a second misses the target by 158 m, and a 30% thrust case fails as expected</li>
+            <li>Limits: vertical flight only, a sudden thrust step is the only failure type, and the solver is a simple search, not an optimizer. Tests compare against the model's own exact solutions, not flight data</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <div class="log-meta">
+            <span class="log-date">Dec 12, 2026</span>
+            <span class="log-tag shipped">Shipped</span>
+          </div>
+          <h3>Database curation agent and new agent skills</h3>
+          <p>
+            The database role can now draft classifications for the empty curated fields (failure mode,
+            propulsion detail, failure time), using only source excerpts I supply. Every claim must quote an
+            excerpt word for word; drafts are checked by the existing validator on a separate copy and need my
+            approval of the exact change. Merging into the database stays a manual step.
+          </p>
+          <ul>
+            <li>New skills: propulsion routing for the MPC agent, observed-vs-synthetic handoff, source ranking and citation format, and an evidence-audit skill for a future reviewer</li>
+            <li>Not yet run against a live model; a matching quote shows the words are in the excerpt, not that they support the value</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <div class="log-meta">
+            <span class="log-date">Dec 12, 2026</span>
+            <span class="log-tag">Site</span>
+          </div>
+          <h3>Password gate removed, presentation linked, database merged into this repo</h3>
+          <ul>
+            <li>Removed the client-side password screen from every page</li>
+            <li>Added a "View Presentation" button to the Project page</li>
+            <li>Merged the LV failure database repository into this one with its full commit history</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <div class="log-meta">
+            <span class="log-date">Dec 1, 2026</span>
+            <span class="log-tag shipped">Shipped</span>
+          </div>
+          <h3>Human-gated orchestrator and MPC agents</h3>
+          <p>
+            Built the workflow code for the two main agents. The orchestrator checks an experiment spec and records my
+            approval tied to that exact spec; the MPC agent may only pick a configuration from the approved list, ask
+            me a question, or stop. Also hardened the standalone MATLAB trajectory model, moved all agent code into one
+            tree, and prepared the final presentation materials.
+          </p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="log-meta">
+            <span class="log-date">Nov 30, 2026</span>
+            <span class="log-tag shipped">Shipped</span>
+          </div>
+          <h3>Client-side password gate on all site pages</h3>
+          <p>
+            Added a password prompt to every page of the site, with its own stylesheet and script.
+            This hides the content from casual visitors; because the check runs in the browser, it is
+            not a security boundary.
+          </p>
+          <ul>
+            <li>New <code>lock.js</code> and <code>lock.css</code>, loaded on Introduction, Research, Project, Regenerated Figure, and Dev Log</li>
+            <li>Removed again on Dec 12, 2026</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <div class="log-meta">
+            <span class="log-date">Nov 3, 2026</span>
+            <span class="log-tag shipped">Shipped</span>
+          </div>
+          <h3>LV failure database: first release and curation split</h3>
+          <p>
+            Built a separate launch-vehicle failure database from McDowell's GCAT launch list, covering
+            orbital launches from 2000 onward, with a daily GitHub Actions refresh. The same day, the
+            curated classifications were split from the raw GCAT data, with a validator and a static site added.
+          </p>
+          <ul>
+            <li>Initial snapshot: 142 orbital launch records, counted as in-flight failures under GCAT's scoring rules</li>
+            <li>Reproduces the paper's window with 117 in-flight failures against the paper's 118</li>
+            <li>Curated classification file (137 rows, all still draft) kept separate so the daily build never overwrites human review</li>
+            <li>Two Starship V2 flights are counted as failures pending confirmation</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <div class="log-meta">
+            <span class="log-date">Nov 3, 2026</span>
+            <span class="log-tag content">Planning</span>
+          </div>
+          <h3>Project backlog defined for the LV failure DOE</h3>
+          <p>
+            Wrote the backlog for the launch-vehicle propulsion failure study: a 20-year failure database,
+            failure-to-perturbation mapping, design-of-experiments runs, and reporting. Each item was
+            tracked as a task.
+          </p>
+          <ul>
+            <li>Phases 0–4 with 18 tasks, all open at the time, plus three open design decisions</li>
+            <li>Open decisions: researcher granularity, whether the paper's table is the fixed baseline, and 3-DOF versus 6-DOF simulator fidelity</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <div class="log-meta">
+            <span class="log-date">Oct 22, 2026</span>
+            <span class="log-tag shipped">Shipped</span>
+          </div>
+          <h3>Sensitivity DOE agent: build notes and quick references</h3>
+          <p>
+            Finished the build documentation for the sensitivity design-of-experiments agent, which ranks
+            the parameters that matter most among many candidates. Written as a start-here guide, a full guide,
+            and a quick reference.
+          </p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="log-meta">
+            <span class="log-date">Oct 20, 2026</span>
+            <span class="log-tag">Prototype</span>
+          </div>
+          <h3>Mission planner scaffold and 3-DOF MPC failure proof of concept</h3>
+          <p>
+            Built a scaffold for the mission planner agent (orchestrator, placeholder tools, configuration,
+            logging, execution history) and a proof-of-concept 3-DOF simulator. The proof of concept injects
+            an engine cut-out at t = 100 s, detects it, and replans with MPC.
+          </p>
+          <ul>
+            <li>Mission planner: four placeholder tools and a tool registry</li>
+            <li>Proof of concept: failure injection, anomaly detection, and MPC-based replanning</li>
+            <li>The first write-ups overstated what was shown; the claims are being narrowed to what the runs actually demonstrate</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <div class="log-meta">
             <span class="log-date">Sep 30 – Oct 1, 2026</span>
             <span class="log-tag">Superseded experiment</span>
           </div>
@@ -258,19 +409,24 @@
       <h2 class="section-title">What's Next</h2>
       <div class="card-grid">
         <div class="card">
-          <span class="card-icon">🧮</span>
-          <h3>Reduced-Order Model</h3>
-          <p>Stand up the initial launch vehicle plant model and baseline MPC solver.</p>
-        </div>
-        <div class="card">
           <span class="card-icon">🤖</span>
-          <h3>Agent Loop Prototype</h3>
-          <p>Wire up the first observe–configure–solve–evaluate–revise loop with a bounded configuration space.</p>
+          <h3>First Live Agent Runs</h3>
+          <p>Connect a model and run the sampled failure cases end to end, with my review at both gates.</p>
         </div>
         <div class="card">
           <span class="card-icon">📈</span>
           <h3>Baseline Comparisons</h3>
-          <p>Run the fixed, rule-based, and single-shot LLM baselines to establish real comparison numbers.</p>
+          <p>Add the rule-based and single-shot LLM baselines and an offline search over the same configuration menu.</p>
+        </div>
+        <div class="card">
+          <span class="card-icon">🧮</span>
+          <h3>Higher-Fidelity Plant</h3>
+          <p>Move beyond vertical flight to the planar model, with gradual engine degradation and a real optimizer.</p>
+        </div>
+        <div class="card">
+          <span class="card-icon">🔎</span>
+          <h3>Source Retrieval</h3>
+          <p>Add search and PDF extraction so the curation agent no longer depends on hand-pasted excerpts.</p>
         </div>
       </div>
     </section>
