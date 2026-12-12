@@ -1,0 +1,5 @@
+# Python dependencies for the agent workflow and simple-v1 tools.
+# Agent workflow itself is stdlib-only; NumPy/SciPy are needed by the tools.
+numpy==2.5.4
+scipy==1.18.1
+matplotlib==3.11.2

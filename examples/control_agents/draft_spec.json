@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "objective": "Illustrative synthetic ascent experiment. Review assumptions; no physics implementation is connected.",
+  "initial_state": {"altitude_m": 0.0, "vertical_velocity_m_s": 0.0, "mass_kg": 1000.0},
+  "propulsion_input": {
+    "kind": "engine_state",
+    "values": {"synthetic": true, "residual_thrust_fraction": 0.8}
+  },
+  "target": {"altitude_m": 1000.0},
+  "model": {"id": "vertical-ascent-proposal", "version": "not-implemented", "dt_s": 1.0},
+  "hard_constraints": {"throttle_min": 0.0, "throttle_max": 1.0},
+  "approved_configs": [
+    {"id": "tracking", "horizon_steps": 10, "weights": {"tracking": 1.0, "effort": 0.1}},
+    {"id": "longer-horizon", "horizon_steps": 20, "weights": {"tracking": 1.0, "effort": 0.1}}
+  ],
+  "verification_checks": ["finite_trajectory", "actuator_limits", "state_constraints"],
+  "tool_versions": {
+    "engine_model": "not-implemented",
+    "mpc_solve": "not-implemented",
+    "trajectory_model": "not-implemented",
+    "verify": "not-implemented"
+  },
+  "max_attempts": 2
+}

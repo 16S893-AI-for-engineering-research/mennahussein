@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "question": "ILLUSTRATIVE TEMPLATE: draft propulsion_detail and failure_time_s for one Falcon 9 failure from supplied excerpts only. Replace the evidence item with text you copied from a real source.",
+  "case_ids": ["2015-F02"],
+  "fields": ["propulsion_detail", "failure_time_s"],
+  "evidence": [
+    {
+      "id": "E1",
+      "case_ids": ["2015-F02"],
+      "url": "https://example.org/replace-with-real-source",
+      "title": "PLACEHOLDER - replace with the source title",
+      "source_type": "primary_report",
+      "locator": "PLACEHOLDER - page or section",
+      "excerpt": "PLACEHOLDER TEXT, NOT A REAL QUOTE. Paste the exact passage from the source here; the agent may quote only this text."
+    }
+  ],
+  "allow_overwrite": false,
+  "max_attempts": 3
+}

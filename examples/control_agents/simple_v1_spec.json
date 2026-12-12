@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "objective": "SYNTHETIC simple-v1 test: hover-climb to 1000 m with a thrust loss at 20 s.",
+  "initial_state": {
+    "altitude_m": 0.0,
+    "vertical_velocity_m_s": 0.0,
+    "mass_kg": 10000.0
+  },
+  "propulsion_input": {
+    "kind": "engine_state",
+    "values": {
+      "label": "synthetic",
+      "nominal_thrust_N": 200000.0,
+      "isp_s": 280.0,
+      "failure_onset_s": 20.0,
+      "residual_thrust_fraction": 0.7
+    }
+  },
+  "target": {
+    "altitude_m": 1000.0,
+    "altitude_tol_m": 50.0,
+    "vertical_velocity_m_s": 0.0,
+    "velocity_tol_m_s": 5.0
+  },
+  "model": {
+    "id": "vertical-point-mass",
+    "version": "simple-v1",
+    "dt_s": 1.0,
+    "t_final_s": 60.0,
+    "g_m_s2": 9.81,
+    "cd_a_m2": 1.0,
+    "rho0_kg_m3": 1.225,
+    "scale_height_m": 8500.0,
+    "substeps": 4
+  },
+  "hard_constraints": {
+    "throttle_min": 0.0,
+    "throttle_max": 1.0,
+    "dry_mass_kg": 4000.0,
+    "max_accel_m_s2": 40.0,
+    "min_altitude_m": 0.0
+  },
+  "approved_configs": [
+    {
+      "id": "tracking",
+      "horizon_steps": 10,
+      "weights": {
+        "tracking": 1.0,
+        "velocity": 0.5,
+        "effort": 0.01
+      }
+    },
+    {
+      "id": "longer-horizon",
+      "horizon_steps": 20,
+      "weights": {
+        "tracking": 1.0,
+        "velocity": 1.0,
+        "effort": 0.01
+      }
+    }
+  ],
+  "verification_checks": [
+    "finite_trajectory",
+    "actuator_limits",
+    "state_constraints",
+    "target_reached",
+    "dynamics_consistency"
+  ],
+  "tool_versions": {
+    "engine_model": "simple-v1",
+    "mpc_solve": "simple-v1",
+    "trajectory_model": "simple-v1",
+    "verify": "simple-v1"
+  },
+  "max_attempts": 2
+}

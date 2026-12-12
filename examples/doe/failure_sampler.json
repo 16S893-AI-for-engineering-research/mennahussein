@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "seed": 20261211,
+  "n_samples": 8,
+  "max_per_case": 1,
+  "filters": {"subsystem": ["Propulsion"], "phase": ["Stage 1", "Stage 2"], "event_type": ["failure"]},
+  "parameters": {
+    "failure_onset_s": [5.0, 40.0],
+    "residual_thrust_fraction": [0.2, 0.9]
+  },
+  "base_spec": "../control_agents/simple_v1_spec.json"
+}
